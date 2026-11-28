@@ -1,43 +1,52 @@
 // Lesson 1: 
-alert('good morning');
-alert('Sherlyne Ochieng')
+// alert('good morning');
+// alert('Sherlyne Ochieng')
 console.log(10 + 5);
 console.log(2 + 2)
 
-const doc = document.body.innerHTML = 'Good morning';
-console.log(doc);
-const doc2 = document.body.innerHTML = 'Sherlyne';
-console.log(doc2);
+// const doc = document.body.innerHTML = 'Good morning';
+// console.log(doc);
+// const doc2 = document.body.innerHTML = 'Sherlyne';
+// console.log(doc2);
 
 // Challenge exercise
-const Tshirt = 10;
+const Shirt = 10;
 const Socks = 8;
 const Plate = 20;
-const total = (Tshirt + Socks + Plate)
+const total = (Shirt + Socks + Plate)
 console.log(total);
 
-const bank = 100;
-const lunch = 20;
-const dinner = 50;
-const use = lunch + dinner;
+const bank1 = 100;
+const lunch1 = 20;
+const dinner1 = 50;
+const use = lunch1 + dinner1;
 const job = 200;
-const totalAmount = (bank - use + job)
+const totalAmount = (bank1 - use + job)
 console.log(totalAmount);
 
-const docum = document.body.innerHTML = 'blank'
-console.log(docum)
-
+// const docum = document.body.innerHTML = 'blank'
+// console.log(docum)
 
 // LESSON 2 : NUMBERS AND MATH
 // items 
 const chicken_soup = 10;
-const burger = (8*3); 
+const burger = 8; 
 const ice_cream = 5; 
+const Price =(chicken_soup + (3 * burger) +ice_cream)
+console.log(`Total price:${Price}`); //
 
-// calculate the order 
+//Calculate how much each person pays 3 people. 
 const people = 3; 
-const orders = (chicken_soup + burger + ice_cream)/ people 
+const orders = Price/3; 
 console.log(orders); // each person pays 13 shillings
+
+const toaster = 18.50;
+const shirts = 7.50;
+const tota = toaster + shirts; 
+const taxed = 0.1; // 0.2
+const tx = tota * taxed ; 
+const totalTaxed = tx+tota; 
+console.log(totalTaxed); // 28.6; 
 
 // convert temperature to celsius and Fahrenheit; 
 let temperature= 0; 
@@ -70,10 +79,8 @@ const totalCost = totalTax + cost;
 console.log(`Total Cost: $ ${totalCost}`);
 // alert(`Total Cost: $${totalCost} \n Thank you, come again!`);
 
-
 const items = '$' + burger; 
 console.log(items); 
-
 
 //LESSON 4. HTML /: 
 console.log('Welcome to the lessons page!');
