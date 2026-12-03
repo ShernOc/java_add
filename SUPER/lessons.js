@@ -40,22 +40,41 @@ const people = 3;
 const orders = Price/3; 
 console.log(orders); // each person pays 13 shillings
 
-const toaster = 18.50;
-const shirts = 7.50;
-const tota = toaster + shirts; 
-const taxed = 0.1; // 0.2
-const tx = tota * taxed ; 
-const totalTaxed = tx+tota; 
-console.log(totalTaxed); // 28.6; 
+// Set up; 
+// Amazon Project 
+const toaster = 18.99;
+const basketball = 10.50;
+const tshirt = 7.50;
+const all = toaster + tshirt + basketball; 
+const shipping = 4.99; 
+const tall = all + shipping; 
+const taxed = 0.1; // 0.2 
+const tx = tall * taxed ; 
+const totalTaxed = tx+tall; 
+console.log(totalTaxed); // 46.178; 
 
-// convert temperature to celsius and Fahrenheit; 
-let temperature= 0; 
-function celsius(temperature){
-    const F = (temperature* 9/5) + 32; 
-    const C = (temperature-32)*5/9
-    return F;
+// Challenge Exercise
+// Convert temperature to celsius and Fahrenheit; 
+function temperature(temp){
+    const F = (temp* 9/5) + 32; 
+    const C = (temp-32)*5/9
+    return F; // or C. 
 }
-console.log(celsius(-5))
+console.log(temperature(86))
+
+// or 
+const F = 25;
+
+function temperatures(temp){
+    if (temp = F){
+        return(temp* 9/5) + 32;
+    }else if(temp = C){
+        return (temp-32)*5/9 ; 
+    } else {
+         return temp; 
+    }
+}
+console.log(temperatures())
 
 //LESSON 3: STRINGS 
 function strings(names){
