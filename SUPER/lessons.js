@@ -77,29 +77,42 @@ function temperatures(temp){
 console.log(temperatures())
 
 //LESSON 3: STRINGS 
-function strings(names){
-    // use concatenation
-    // alert(`my name is ${names}`);
-    // return names;
-    const name = `my name is ${names}`
-    return name 
-} 
-
-console.log(strings('sherlyne'))
-
 // Items In Cart :
-const coffee2 = 599/100;
-const bagel2 = 295/100; 
+const coffee2 = 599;
+const bagel2 = 295; 
 const soup = 9
 const tax = 0.1
 const cost= Math.round(coffee2 + bagel2 + soup); 
 const totalTax = cost * tax; 
 const totalCost = totalTax + cost; 
-console.log(`Total Cost: $ ${totalCost}`);
+console.log(`Total Cost:$ ${totalCost}`);
 // alert(`Total Cost: $${totalCost} \n Thank you, come again!`);
 
 const items = '$' + burger; 
-console.log(items); 
+console.log(items);
+const myName = 'sherlyne'; 
+console.log('My name is myName');  
+
+//alert(`My name is: ${myName}`);
+const coffee4 = 5; 
+const bagel1 = 3; 
+
+console.log(`Total cost: $ ${bagel1+coffee4}`);
+//'Total cost: $ 8'
+//alert (`Total cost:$ ${bagel1+coffee4}`);
+
+const coffee1 = 599;
+const bagel = 295
+const totalC = coffee1+ bagel; 
+console.log(`Total cost:$${totalC}`);
+//'Total cost: $ 894'
+
+const Total = totalC/100; 
+const fullTotal = Total;
+console.log(`Total cost $ ${fullTotal}`)
+// alert(`Total cost $ ${fullTotal}`)
+
+// alert(`Total cost $ ${fullTotal}\n Thank you, come again`);
 
 //LESSON 4. HTML /: 
 console.log('Welcome to the lessons page!');
